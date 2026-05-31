@@ -220,3 +220,18 @@ Managed by `scan` mode. Do not edit rows manually — use `apply`/`track` modes 
 | 2026-05-28 | Senior Fullstack Engineer (Ruby+React) | WALTER | Remote | https://weworkremotely.com/remote-jobs/walter-senior-fullstack-engineer-ruby-react | weworkremotely_eng | — |
 | 2026-05-28 | Senior Software Engineer, Workspaces | Weights & Biases | Remote (US) | https://jobs.lever.co/wandb/edc72af7-6058-456c-9cac-b3367b87440a | lever_remote | MLOps |
 | 2026-05-28 | Software Engineer | Youth Inc | Boston, MA | https://news.ycombinator.com/item?id=47975571#47977953 | hn_hiring | non-profit; Boston onsite |
+| 2026-05-31 | Senior Software Engineer, Backend | Flex | Remote / SF / NYC / Miami | https://jobs.lever.co/Flex/151e09c6-398f-4fe0-8da7-8fd7814d1bae | lever_remote | fintech; rent payments |
+| 2026-05-31 | Senior/Staff Software Engineer, Backend | Flow | Remote | https://jobs.lever.co/flowlife/5df85365-1917-49ad-8637-6c392fa9b1c4 | lever_remote | early-stage startup |
+| 2026-05-31 | Senior Backend Software Engineer | Jobgether | Remote (California) | https://jobs.lever.co/jobgether/95d6cddb-cb75-4b7b-bdbb-61cfa8801b7a | lever_remote | aggregator |
+| 2026-05-31 | Senior Backend Software Engineer | Jobgether | Remote (Illinois) | https://jobs.lever.co/jobgether/dbaa617f-541f-4af7-b451-ef82b215a42f | lever_remote | aggregator |
+| 2026-05-31 | Remote Software Engineer - Senior | Jobgether | Remote | https://jobs.lever.co/jobgether/3e572b5a-cd71-4332-a4b1-308f64b00d11 | lever_remote | aggregator |
+| 2026-05-31 | Senior Staff Software Engineer | Jobgether | Remote | https://jobs.lever.co/jobgether/ca09d984-6e52-431f-9c51-6d6c54264253 | lever_remote | aggregator |
+| 2026-05-31 | Founding Applied AI Engineer | Matterhaul | San Francisco, CA | https://news.ycombinator.com/item?id=47975571#47977906 | hn_hiring | onsite SF SoMa 4 days/wk; US auth req |
+| 2026-05-31 | Senior Software Engineer, Full Stack | Oowlish Technology | Remote | https://jobs.lever.co/oowlish/a41b9cb0-98e0-4085-8862-c4e91c454ef2 | lever_remote | staffing co.; Node.js/React/AI focus |
+| 2026-05-31 | Senior Software Engineer, Full-Stack | Owner | Remote (US/CA) | https://jobs.lever.co/owner/a72058a0-6d4a-4310-8e01-68b950decf82 | lever_remote | restaurant tech platform |
+| 2026-05-31 | Staff Software Engineer, Full-Stack | Owner | Remote (US/CA) | https://jobs.lever.co/owner/a50c8e21-f712-4ac5-b0f4-1e47c1de7479 | lever_remote | restaurant tech platform |
+| 2026-05-31 | Senior/Staff Go Backend Engineer | Qonto | Remote (EU) | https://jobs.lever.co/qonto/a2a71652-40f6-4c1a-8ae1-90127e0ce1cf | lever_remote | French neobank; EU-only |
+| 2026-05-31 | Senior Backend Software Engineer | Teleport | Remote (US) | https://jobs.lever.co/teleport/d4367dc0-c5dd-4699-a40a-941faa13905b | lever_remote | $180k–$327k; Go/Rust; security infra |
+| 2026-05-31 | Senior Full Stack Engineer | Teleport | Remote (US) | https://jobs.lever.co/teleport/0c51a43a-8721-4379-ab6c-022e0ff72cb1 | lever_remote | Go/Rust; security infra |
+| 2026-05-31 | Senior Software Engineer, AI Product | Vanta | Remote (US) | https://weworkremotely.com/remote-jobs/vanta-senior-software-engineer-ai-product | weworkremotely_eng | compliance automation |
+| 2026-05-31 | Senior Software Engineer | WALTER | Remote | https://weworkremotely.com/remote-jobs/walter-senior-software-engineer | weworkremotely_eng | — |
