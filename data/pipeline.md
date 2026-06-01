@@ -235,3 +235,30 @@ Managed by `scan` mode. Do not edit rows manually — use `apply`/`track` modes 
 | 2026-05-31 | Senior Full Stack Engineer | Teleport | Remote (US) | https://jobs.lever.co/teleport/0c51a43a-8721-4379-ab6c-022e0ff72cb1 | lever_remote | Go/Rust; security infra |
 | 2026-05-31 | Senior Software Engineer, AI Product | Vanta | Remote (US) | https://weworkremotely.com/remote-jobs/vanta-senior-software-engineer-ai-product | weworkremotely_eng | compliance automation |
 | 2026-05-31 | Senior Software Engineer | WALTER | Remote | https://weworkremotely.com/remote-jobs/walter-senior-software-engineer | weworkremotely_eng | — |
+| 2026-06-01 | Senior Backend Engineer | AdCopy.ai | Remote | https://weworkremotely.com/remote-jobs/adcopy-ai-senior-backend-engineer-for-ai-startup | weworkremotely_eng | — |
+| 2026-06-01 | Backend Software Engineer, Software Platform | Addepar | Remote | https://builtin.com/job/engineer/backend-software-engineer-software-platform/107298 | builtin_remote | — |
+| 2026-06-01 | Engineering Manager, Cybersecurity Products | Anthropic | SF / NYC | https://job-boards.greenhouse.io/anthropic/jobs/5236531008 | anthropic | — |
+| 2026-06-01 | Engineering Manager, Platform Foundations | Anthropic | San Francisco, CA | https://job-boards.greenhouse.io/anthropic/jobs/5206492008 | anthropic | — |
+| 2026-06-01 | Software Engineer, Claude Design | Anthropic | SF / NYC / Seattle | https://job-boards.greenhouse.io/anthropic/jobs/5229345008 | anthropic | — |
+| 2026-06-01 | Software Engineer, Python (Backend) | AssemblyAI | Remote | https://boards.greenhouse.io/assemblyai/jobs/4053642005 | greenhouse_remote | distinct listing from prior AssemblyAI entry |
+| 2026-06-01 | Senior Data Engineer | Capital One | Remote | https://weworkremotely.com/remote-jobs/capital-one-senior-data-engineer-capital-one-software-remote | weworkremotely_eng | — |
+| 2026-06-01 | Senior/Staff Software Engineer – Backend/Python | Close | Remote (US) | https://weworkremotely.com/remote-jobs/close-senior-staff-software-engineer-backend-python-usa-100-remote-3 | weworkremotely_eng | re-post; prior listings -1 and -2 |
+| 2026-06-01 | Senior Staff Software Engineer, Backend (Consumer – Growth) | Coinbase | Remote (US) | https://boards.greenhouse.io/coinbase/jobs/6947955 | greenhouse_remote | crypto |
+| 2026-06-01 | Staff Software Engineer, Backend (Platform – AI and Automation) | Coinbase | Remote (US) | https://boards.greenhouse.io/coinbase/jobs/5948877 | greenhouse_remote | AI-powered ops automation |
+| 2026-06-01 | Sr. Software Engineer | Enter RCM | Remote | https://jobs.lever.co/enter-rcm-llc/f319ff91-35b4-46b3-a453-52dc38dcde72 | lever_remote | revenue cycle management |
+| 2026-06-01 | Senior Full Stack Engineer – Java & AI | Everbridge | Remote | https://jobs.lever.co/everbridge/2525b131-e86b-4b1a-92ab-70cf7969c994 | lever_remote | critical event management |
+| 2026-06-01 | Senior Software Engineer, Backend | Finch | Remote | https://jobs.lever.co/finch/ef37a608-380b-4bc3-92ba-15053e5edc57 | lever_remote | employment data API |
+| 2026-06-01 | Senior Backend Software Engineer, Platform | Ledger Investing | Remote | https://builtin.com/job/engineer/senior-backend-software-engineer-platform/1200437 | builtin_remote | insurtech |
+| 2026-06-01 | Senior Python & LLM/AI Engineer | Lemon.io | Remote | https://weworkremotely.com/remote-jobs/lemon-io-senior-python-llm-ai-engineer | weworkremotely_eng | talent marketplace |
+| 2026-06-01 | Backend Engineer, Ops Platform | Lime | Remote (US/CA) | https://builtin.com/job/engineer/backend-engineer-ops-platform/1850680 | builtin_remote | micro-mobility |
+| 2026-06-01 | Senior Software Engineer | PlayOn Sports | Remote | https://jobs.lever.co/playonsports/78469e7c-24d5-4a02-912e-6ec65f156178 | lever_remote | — |
+| 2026-06-01 | Senior Backend Engineer | Proton.ai | Remote | https://weworkremotely.com/remote-jobs/proton-ai-senior-backend-engineer | weworkremotely_eng | AI-powered sales platform |
+| 2026-06-01 | Senior / Staff Backend Engineer | Qonto | Remote (EU) | https://jobs.lever.co/qonto/cb08b718-ee57-4a19-bff5-b97ad448b7a0 | lever_remote | French neobank; EU-only |
+| 2026-06-01 | Backend Engineer, Developer Platform | Reddit | Remote | https://builtin.com/job/engineer/backend-engineer-developer-platform/1625705 | builtin_remote | — |
+| 2026-06-01 | Staff Software Engineer, ML Ranking Platform | Reddit | Remote | https://boards.greenhouse.io/reddit/jobs/7188584 | greenhouse_remote | — |
+| 2026-06-01 | Staff Backend Engineer | RemoFirst | Remote | https://jobs.lever.co/remofirst/4b83d09b-0cc0-4135-9776-b21cdf6e1c92 | lever_remote | global HR/payroll |
+| 2026-06-01 | Senior Machine Learning Engineer | Samsara | Remote (US) | https://boards.greenhouse.io/samsara/jobs/7266188 | greenhouse_remote | fleet/IoT operations |
+| 2026-06-01 | Senior Software Engineer, AI Platform | Samsara | Remote (US) | https://boards.greenhouse.io/samsara/jobs/7266719 | greenhouse_remote | fleet/IoT operations |
+| 2026-06-01 | Senior Software Engineer II, External Platform | Samsara | Remote (US) | https://boards.greenhouse.io/samsara/jobs/7210188 | greenhouse_remote | fleet/IoT operations |
+| 2026-06-01 | Senior Backend Software Engineer, Artificial Intelligence | Wellhub | Remote | https://boards.greenhouse.io/gympass/jobs/7614853002 | greenhouse_remote | corporate wellness; fmr. Gympass |
+| 2026-06-01 | Backend Engineer, Accounting Platform | Wholesail | Remote | https://builtin.com/job/backend-engineer-accounting-platform/1940961 | builtin_remote | B2B beverage industry |
