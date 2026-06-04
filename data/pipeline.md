@@ -262,3 +262,16 @@ Managed by `scan` mode. Do not edit rows manually — use `apply`/`track` modes 
 | 2026-06-01 | Senior Software Engineer II, External Platform | Samsara | Remote (US) | https://boards.greenhouse.io/samsara/jobs/7210188 | greenhouse_remote | fleet/IoT operations |
 | 2026-06-01 | Senior Backend Software Engineer, Artificial Intelligence | Wellhub | Remote | https://boards.greenhouse.io/gympass/jobs/7614853002 | greenhouse_remote | corporate wellness; fmr. Gympass |
 | 2026-06-01 | Backend Engineer, Accounting Platform | Wholesail | Remote | https://builtin.com/job/backend-engineer-accounting-platform/1940961 | builtin_remote | B2B beverage industry |
+| 2026-06-04 | Senior Software/AI Engineer | BillionToOne | Menlo Park, CA (Onsite) | https://news.ycombinator.com/item?id=47975571#47978952 | hn_hiring | genomics / precision dx; onsite |
+| 2026-06-04 | Sr. Lead Machine Learning Engineer, Shopping | Capital One | Remote (US) | https://weworkremotely.com/remote-jobs/capital-one-sr-lead-machine-learning-engineer-shopping-remote-eligible | weworkremotely_eng | — |
+| 2026-06-04 | Senior Robotics Software Engineer | Charge Robotics | SF Bay Area, CA (Onsite) | https://news.ycombinator.com/item?id=47975571#47979377 | hn_hiring | solar panel automation; onsite |
+| 2026-06-04 | Software Engineer (AI Platform) | Conversica | Remote | https://jobs.lever.co/conversica/765d2754-a07a-4a83-8a9d-fc25b80d73c3 | lever_remote | conversational AI (email/SMS/chat) |
+| 2026-06-04 | Senior Backend Engineer, Data | Customer.io | Remote (Americas) | https://boards.greenhouse.io/customerio/jobs/5047819 | greenhouse_remote | — |
+| 2026-06-04 | Senior Backend Engineer - ML | Fin (fmr. Intercom) | Remote | https://boards.greenhouse.io/intercom/jobs/5958240 | greenhouse_remote | company rebranded from Intercom |
+| 2026-06-04 | Senior Backend Engineer, Multitenancy | Grafana Labs | Remote (Americas EST) | https://boards.greenhouse.io/grafanalabs/jobs/4754354004 | greenhouse_remote | — |
+| 2026-06-04 | Senior ML Engineer | Kouper Health | Remote | https://jobs.lever.co/kouperhealth/a241d5ad-4e04-4e45-9076-0355c4bcec5b | lever_remote | LLM-based patient engagement |
+| 2026-06-04 | Senior AI Engineer / Architect | Lemon.io | Remote | https://weworkremotely.com/remote-jobs/lemon-io-senior-ai-engineer-architect | weworkremotely_eng | talent marketplace |
+| 2026-06-04 | Senior/Staff Software Engineers | Mobian | Remote (US/Global) | https://news.ycombinator.com/item?id=47975571#48026290 | hn_hiring | multiple roles |
+| 2026-06-04 | Backend Engineer, Core Technology | Stripe | Dublin, Ireland | https://stripe.com/jobs/listing/backend-engineer-core-technology/7182617 | stripe | Dublin location |
+| 2026-06-04 | Remote Senior Software Engineer | Turing | Remote (Worldwide) | https://www.linkedin.com/jobs/view/remote-senior-software-engineer-at-turing-4422443967 | linkedin_remote_swe | — |
+| 2026-06-04 | Software Engineer | Zivid | Oslo, Norway (Onsite) | https://news.ycombinator.com/item?id=47975571#48021269 | hn_hiring | 3D vision sensors; onsite Oslo |
