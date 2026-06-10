@@ -275,3 +275,69 @@ Managed by `scan` mode. Do not edit rows manually — use `apply`/`track` modes 
 | 2026-06-04 | Backend Engineer, Core Technology | Stripe | Dublin, Ireland | https://stripe.com/jobs/listing/backend-engineer-core-technology/7182617 | stripe | Dublin location |
 | 2026-06-04 | Remote Senior Software Engineer | Turing | Remote (Worldwide) | https://www.linkedin.com/jobs/view/remote-senior-software-engineer-at-turing-4422443967 | linkedin_remote_swe | — |
 | 2026-06-04 | Software Engineer | Zivid | Oslo, Norway (Onsite) | https://news.ycombinator.com/item?id=47975571#48021269 | hn_hiring | 3D vision sensors; onsite Oslo |
+| 2026-06-10 | Senior Static Analysis Software Engineer | Adacore | Remote / On-Site | https://news.ycombinator.com/item?id=48357725#48357732 | hn_hiring | compiler & static analysis tools |
+| 2026-06-10 | Software Engineer II, Machine Learning (Feature Platform) | Affirm | Remote (US) | https://job-boards.greenhouse.io/affirm/jobs/7694294003 | greenhouse_remote | $142K-$210K |
+| 2026-06-10 | Senior Platform Engineer | Agiloft | Remote | https://jobs.lever.co/agiloft/035eebc4-539f-4040-96a7-32541cf73cc2 | lever_remote | — |
+| 2026-06-10 | Engineering Manager, Privacy Infrastructure | Anthropic | SF / Seattle | https://job-boards.greenhouse.io/anthropic/jobs/5227810008 | anthropic | — |
+| 2026-06-10 | Staff + Senior Software Engineer, Inference | Anthropic | SF / NYC / Seattle | https://job-boards.greenhouse.io/anthropic/jobs/5245851008 | anthropic | — |
+| 2026-06-10 | Staff + Sr. Software Engineer, Cloud Inference | Anthropic | San Francisco, CA | https://job-boards.greenhouse.io/anthropic/jobs/5231496008 | anthropic | — |
+| 2026-06-10 | Staff+ Software Engineer, GRC Platform | Anthropic | SF / NYC / Seattle | https://job-boards.greenhouse.io/anthropic/jobs/5250091008 | anthropic | — |
+| 2026-06-10 | Staff+ Software Engineer, Kubernetes Platform | Anthropic | London, UK | https://job-boards.greenhouse.io/anthropic/jobs/5211305008 | anthropic | London variant of role 5211241008 |
+| 2026-06-10 | Senior Software Engineer, Platform | Aquabyte | SF (HYBRID) | https://news.ycombinator.com/item?id=48357725#48402193 | hn_hiring | aquaculture AI |
+| 2026-06-10 | Senior Software Engineer (Backend) – AI/ML | ClickHouse | Remote (US) | https://job-boards.greenhouse.io/clickhouse/jobs/6009092004 | greenhouse_remote | — |
+| 2026-06-10 | Senior Software Engineer, Growth | Clerk | Remote | https://weworkremotely.com/remote-jobs/clerk-senior-software-engineer-growth | weworkremotely_eng | auth / user-mgmt SaaS |
+| 2026-06-10 | Senior Software Engineer | Cue | Remote (Eastern Europe only) | https://weworkremotely.com/remote-jobs/cue-senior-software-engineer | weworkremotely_eng | $100K+; geolocked Bulgaria/Poland/Romania |
+| 2026-06-10 | Staff Software Engineer, Backend | Cyngn | Remote | https://jobs.lever.co/cyngn/a343ef0b-d8de-4195-ba96-251c479ff354 | lever_remote | autonomous vehicles |
+| 2026-06-10 | Senior Software Engineer, Backend | Disney | New York, NY (ONSITE) | https://news.ycombinator.com/item?id=48357725#48462170 | hn_hiring | — |
+| 2026-06-10 | AI Engineer | EggAI | Remote (EU / CH / NO) | https://news.ycombinator.com/item?id=48357725#48444439 | hn_hiring | — |
+| 2026-06-10 | Platform Engineer | EggAI | Remote (EU / CH / NO) | https://news.ycombinator.com/item?id=48357725#48444439 | hn_hiring | — |
+| 2026-06-10 | AI Engineer (Mid/Senior) | EverAI | Remote (Worldwide) | https://weworkremotely.com/remote-jobs/everai-mid-senior-ai-engineer-remote-worldwide | weworkremotely_eng | 5+ yrs; advanced degree pref. |
+| 2026-06-10 | Senior Software Engineer, Backend | Everbridge | Remote | https://jobs.lever.co/everbridge/0964ac56-b6ec-4090-b851-92b6f494362e | lever_remote | distinct from prior Everbridge listing |
+| 2026-06-10 | Backend Engineer, ML Platform | Frontera | Bogotá / Medellín (Remote) | https://job-boards.greenhouse.io/fronterahealth/jobs/5010554007 | greenhouse_remote | Colombia; health tech |
+| 2026-06-10 | Principal Software Engineer | FusionAuth | Remote (USA / Europe) | https://news.ycombinator.com/item?id=48357725#48360523 | hn_hiring | $225K-$270K; auth/identity platform |
+| 2026-06-10 | Machine Learning Engineer | G-Research | London, UK (ONSITE) | https://news.ycombinator.com/item?id=48357725#48443143 | hn_hiring | quant finance; London only |
+| 2026-06-10 | Production Software Engineer | G-Research | London, UK (ONSITE) | https://news.ycombinator.com/item?id=48357725#48443143 | hn_hiring | quant finance; London only |
+| 2026-06-10 | Full-Stack Engineer | Hatchet | NYC / SF / Remote (US/EU) | https://news.ycombinator.com/item?id=48357725#48362455 | hn_hiring | workflow orchestration |
+| 2026-06-10 | Radar AI Engineer | Husense | The Hague, Netherlands (ONSITE) | https://news.ycombinator.com/item?id=48357725#48372049 | hn_hiring | 80% onsite; Netherlands |
+| 2026-06-10 | Lead Software Engineer | Jobgether | Remote | https://jobs.lever.co/jobgether/c63eb280-63b0-4938-b2f5-cb0a3cf65d3f | lever_remote | aggregator |
+| 2026-06-10 | Senior Full Stack Engineer | Jobgether | Remote | https://jobs.lever.co/jobgether/fd76cdd5-d027-4ff1-a3f3-e561c770e39f | lever_remote | aggregator |
+| 2026-06-10 | Staff Software Engineer | Jobgether | Remote (South Africa) | https://jobs.lever.co/jobgether/b53e762d-d970-488f-ab9b-28b76bf1d59e | lever_remote | aggregator |
+| 2026-06-10 | Senior Full Stack Software Engineer | Knock | Remote (US) | https://job-boards.greenhouse.io/knock/jobs/5745759004 | greenhouse_remote | $156K-$185K |
+| 2026-06-10 | Senior Software Engineer, Backend | Knock | Remote (US) | https://job-boards.greenhouse.io/knock/jobs/5763234004 | greenhouse_remote | $156K-$185K |
+| 2026-06-10 | Full-Stack Engineer | LabAMI | Remote (US) | https://news.ycombinator.com/item?id=48357725#48448546 | hn_hiring | equity only; no salary |
+| 2026-06-10 | Backend Engineer | Neurotone.ai | Remote (Americas / W. Europe) | https://news.ycombinator.com/item?id=48357725#48359301 | hn_hiring | hearing health AI |
+| 2026-06-10 | Senior Software Engineer, Full Stack | Pango | Remote (LATAM) | https://news.ycombinator.com/item?id=48357725#48458096 | hn_hiring | — |
+| 2026-06-10 | Software Engineer – Full Stack AI | PerfectServe | Remote (US) | https://job-boards.greenhouse.io/perfectserve/jobs/5830849004 | greenhouse_remote | clinical communication |
+| 2026-06-10 | Fullstack Software Engineer | PermitFlow | New York, NY (ONSITE) | https://news.ycombinator.com/item?id=48357725#48428518 | hn_hiring | $125K-$245K; permitting SaaS |
+| 2026-06-10 | Staff Software Engineer | PermitFlow | New York, NY (ONSITE) | https://news.ycombinator.com/item?id=48357725#48428518 | hn_hiring | $200K-$275K |
+| 2026-06-10 | Senior Software Engineer, Machine Learning | Planet | Remote (US) | https://job-boards.greenhouse.io/planetlabs/jobs/7374537 | greenhouse_remote | satellite imagery |
+| 2026-06-10 | Backend Engineer | PostHog | Remote (Global) | https://news.ycombinator.com/item?id=48357725#48357778 | hn_hiring | open-source analytics; GMT-8 to GMT+2 |
+| 2026-06-10 | Full-Stack Software Engineer | PrairieLearn | Remote (US) | https://news.ycombinator.com/item?id=48357725#48359483 | hn_hiring | $100K-$140K; below comp floor |
+| 2026-06-10 | Senior Software Platform Engineer | Prolific Machines | Emeryville, CA (ONSITE) | https://news.ycombinator.com/item?id=48357725#48454717 | hn_hiring | $160K-$210K; synthetic biology |
+| 2026-06-10 | Software Engineer | Relevant Healthcare | Remote (US / Canada) | https://news.ycombinator.com/item?id=48357725#48360006 | hn_hiring | Rails / TypeScript / GraphQL |
+| 2026-06-10 | Backend Engineer (Rust) | Rerun | Remote (Stockholm TZ) | https://news.ycombinator.com/item?id=48357725#48369847 | hn_hiring | robotics / 3D visualization |
+| 2026-06-10 | Software Engineer, Infrastructure | Rerun | Remote (Stockholm TZ) | https://news.ycombinator.com/item?id=48357725#48369847 | hn_hiring | robotics / 3D visualization |
+| 2026-06-10 | Backend Engineer (API) | Runway | Remote (Global) | https://news.ycombinator.com/item?id=48357725#48363323 | hn_hiring | creative AI (video/image gen) |
+| 2026-06-10 | Engineering Manager (API) | Runway | Remote (Global) | https://news.ycombinator.com/item?id=48357725#48363323 | hn_hiring | creative AI (video/image gen) |
+| 2026-06-10 | Senior Infrastructure Engineer | SecureBio Detection | Cambridge, MA (Onsite / Remote E. Coast) | https://news.ycombinator.com/item?id=48357725#48361869 | hn_hiring | biosecurity |
+| 2026-06-10 | Senior Software Engineer | SecureBio Detection | Cambridge, MA (Onsite / Remote E. Coast) | https://news.ycombinator.com/item?id=48357725#48361869 | hn_hiring | high-performance pipelines |
+| 2026-06-10 | Staff Full Stack Engineer | Seeq | Remote (PST crossover) | https://news.ycombinator.com/item?id=48357725#48362756 | hn_hiring | $170K+ + equity; industrial analytics |
+| 2026-06-10 | Staff Software Engineer, Developer Experience | Seeq | Remote (PST crossover) | https://news.ycombinator.com/item?id=48357725#48362756 | hn_hiring | $170K+ + equity |
+| 2026-06-10 | Staff Software Engineer, Platform | Seeq | Remote (PST crossover) | https://news.ycombinator.com/item?id=48357725#48362756 | hn_hiring | $170K+ + equity |
+| 2026-06-10 | Senior ML Engineer (AI Document Intelligence) | Shado Ventures | Remote | https://weworkremotely.com/remote-jobs/shado-ventures-senior-ml-engineer-ai-document-intelligence-remote-15k-contract | weworkremotely_eng | $15K contract only |
+| 2026-06-10 | Lead Software Engineer (Full Stack & AI) | Smart Working Solutions | Remote | https://jobs.lever.co/smart-working-solutions/e89ce0c7-350d-48ec-9b1d-0daf49622e6a | lever_remote | compliance / learning platform |
+| 2026-06-10 | Software Engineer, Platform | Speechify | Hollywood, CA (ONSITE) | https://builtin.com/job/software-engineer-platform-hollywood-usa/7348048 | builtin_remote | $140K-$200K; text-to-speech AI |
+| 2026-06-10 | Machine Learning Engineer | StackAdapt | Remote | https://job-boards.greenhouse.io/stackadapt/jobs/4131244009 | greenhouse_remote | programmatic advertising |
+| 2026-06-10 | Senior Software Engineer | Stellar AI | Remote (US / UK / CA / EU) | https://weworkremotely.com/remote-jobs/stellar-ai-senior-software-engineer | weworkremotely_eng | deadline Jun 18 2026 |
+| 2026-06-10 | Senior Backend Engineer | Stripe | Remote | https://weworkremotely.com/remote-jobs/stripe-senior-backend-engineer | weworkremotely_eng | 5+ yrs; Ruby / Go / Java |
+| 2026-06-10 | Machine Learning Software Engineer | Subtle Medical | Remote (North America) | https://news.ycombinator.com/item?id=48357725#48359673 | hn_hiring | medical imaging AI |
+| 2026-06-10 | Senior Platform Engineer | Subtle Medical | Remote (North America) | https://news.ycombinator.com/item?id=48357725#48359673 | hn_hiring | medical imaging AI |
+| 2026-06-10 | Software Engineer | Tetsuwan Scientific | San Francisco, CA (ONSITE) | https://news.ycombinator.com/item?id=48357725#48406760 | hn_hiring | $140K-$180K; lab automation; OCaml/Python/TS |
+| 2026-06-10 | Backend Engineer | Twindo | Remote (LATAM) | https://news.ycombinator.com/item?id=48357725#48358258 | hn_hiring | fintech; Python/Django |
+| 2026-06-10 | Full Stack Engineer | Twindo | Remote (LATAM) | https://news.ycombinator.com/item?id=48357725#48358258 | hn_hiring | fintech |
+| 2026-06-10 | Staff Software Engineer | Vestwell | NYC / Scottsdale / Austin (HYBRID) | https://news.ycombinator.com/item?id=48357725#48464514 | hn_hiring | $185K-$200K; retirement tech |
+| 2026-06-10 | Senior Backend Engineer | Weave Bio | San Francisco, CA (HYBRID) | https://news.ycombinator.com/item?id=48357725#48446422 | hn_hiring | Python/Django; 3 days/wk onsite |
+| 2026-06-10 | Staff Backend Engineer | Weave Bio | San Francisco, CA (HYBRID) | https://news.ycombinator.com/item?id=48357725#48446422 | hn_hiring | Python/Django; 3 days/wk onsite |
+| 2026-06-10 | Engineering Manager, Developer Productivity | Webflow | Remote (US / CA) | https://job-boards.greenhouse.io/webflow/jobs/7832069 | greenhouse_remote | — |
+| 2026-06-10 | Senior Machine Learning Engineer | Zencastr | Remote | https://weworkremotely.com/remote-jobs/zencastr-senior-machine-learning-engineer | weworkremotely_eng | podcast creation |
+| 2026-06-10 | Senior Backend/Infrastructure Engineer | Zulip | Remote (Worldwide) | https://news.ycombinator.com/item?id=48357725#48361570 | hn_hiring | open-source chat |
