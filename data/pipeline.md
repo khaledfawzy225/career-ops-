@@ -341,3 +341,17 @@ Managed by `scan` mode. Do not edit rows manually — use `apply`/`track` modes 
 | 2026-06-10 | Engineering Manager, Developer Productivity | Webflow | Remote (US / CA) | https://job-boards.greenhouse.io/webflow/jobs/7832069 | greenhouse_remote | — |
 | 2026-06-10 | Senior Machine Learning Engineer | Zencastr | Remote | https://weworkremotely.com/remote-jobs/zencastr-senior-machine-learning-engineer | weworkremotely_eng | podcast creation |
 | 2026-06-10 | Senior Backend/Infrastructure Engineer | Zulip | Remote (Worldwide) | https://news.ycombinator.com/item?id=48357725#48361570 | hn_hiring | open-source chat |
+| 2026-06-13 | Full-Stack Engineer | Better Stack | Remote (N. America / Europe) | https://news.ycombinator.com/item?id=48357725#48360222 | hn_hiring | observability / logging SaaS |
+| 2026-06-13 | Software Engineer | Campbell | Baltimore, MD (HYBRID) | https://news.ycombinator.com/item?id=48357725#48495482 | hn_hiring | — |
+| 2026-06-13 | Full-Stack Engineer | Cardog | Toronto / Remote (Canada) | https://news.ycombinator.com/item?id=48357725#48498049 | hn_hiring | AI automotive platform |
+| 2026-06-13 | AI/ML Engineer | Cardog | Toronto / Remote (Canada) | https://news.ycombinator.com/item?id=48357725#48498049 | hn_hiring | AI automotive platform |
+| 2026-06-13 | Data Engineer | Cardog | Toronto / Remote (Canada) | https://news.ycombinator.com/item?id=48357725#48498049 | hn_hiring | AI automotive platform |
+| 2026-06-13 | Full-Stack Engineer | Carma | San Francisco, CA (ONSITE) | https://news.ycombinator.com/item?id=48357725#48479130 | hn_hiring | YC W24; $175K–$450K + 2–5% equity |
+| 2026-06-13 | Senior Backend Engineer | Famly | Remote (Global) | https://weworkremotely.com/remote-jobs/famly-senior-backend-engineer | weworkremotely_eng | childcare SaaS |
+| 2026-06-13 | Software Engineer | Mightier | Boston, MA (HYBRID) | https://news.ycombinator.com/item?id=48357725#48492735 | hn_hiring | EdTech / health games |
+| 2026-06-13 | Senior Software Engineer | Sked Social | Remote (Global) | https://weworkremotely.com/remote-jobs/sked-social-senior-software-engineer | weworkremotely_eng | social media scheduling |
+| 2026-06-13 | Staff Software Engineer, Machine Learning | SmarterDx | Remote (US) | https://job-boards.greenhouse.io/smarterdx/jobs/4730428007 | greenhouse_remote | $230K–$260K; AI clinical coding |
+| 2026-06-13 | Full Stack Software Engineer | UpMetrics | Sacramento, CA (HYBRID) | https://news.ycombinator.com/item?id=48357725#48470128 | hn_hiring | $145K–$170K; impact analytics |
+| 2026-06-13 | Principal Software Engineer, Machine Learning Simulations | Upstart | Remote (US) | https://job-boards.greenhouse.io/upstart/jobs/7489128 | greenhouse_remote | $195K–$270K; AI lending platform |
+| 2026-06-13 | Senior Software Engineer | Upwave | Remote (US) | https://news.ycombinator.com/item?id=48357725#48507707 | hn_hiring | $150K–$175K; brand analytics |
+| 2026-06-13 | Senior Software Engineer, Machine Learning | ZipRecruiter | Santa Monica, CA (HYBRID) | https://job-boards.greenhouse.io/ziprecruiter/jobs/5167470 | greenhouse_remote | $140K–$225K |
