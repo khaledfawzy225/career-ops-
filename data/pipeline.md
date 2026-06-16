@@ -355,3 +355,34 @@ Managed by `scan` mode. Do not edit rows manually — use `apply`/`track` modes 
 | 2026-06-13 | Principal Software Engineer, Machine Learning Simulations | Upstart | Remote (US) | https://job-boards.greenhouse.io/upstart/jobs/7489128 | greenhouse_remote | $195K–$270K; AI lending platform |
 | 2026-06-13 | Senior Software Engineer | Upwave | Remote (US) | https://news.ycombinator.com/item?id=48357725#48507707 | hn_hiring | $150K–$175K; brand analytics |
 | 2026-06-13 | Senior Software Engineer, Machine Learning | ZipRecruiter | Santa Monica, CA (HYBRID) | https://job-boards.greenhouse.io/ziprecruiter/jobs/5167470 | greenhouse_remote | $140K–$225K |
+| 2026-06-16 | Engineering Manager, Cloud Safety | Anthropic | SF / Seattle | https://job-boards.greenhouse.io/anthropic/jobs/5252928008 | anthropic | — |
+| 2026-06-16 | Engineering Manager, Enterprise | Anthropic | SF / NYC | https://job-boards.greenhouse.io/anthropic/jobs/5255912008 | anthropic | — |
+| 2026-06-16 | Software Engineer, RL Data | Anthropic | London, UK / SF / NYC | https://job-boards.greenhouse.io/anthropic/jobs/5238606008 | anthropic | — |
+| 2026-06-16 | Staff Software Engineer, Infrastructure Asset Systems | Anthropic | SF / NYC / Seattle | https://job-boards.greenhouse.io/anthropic/jobs/5237762008 | anthropic | — |
+| 2026-06-16 | Staff Software Engineer, People Products | Anthropic | Remote / SF | https://job-boards.greenhouse.io/anthropic/jobs/5119468008 | anthropic | — |
+| 2026-06-16 | Staff+ Software Engineer, Developer Productivity | Anthropic | London, UK | https://job-boards.greenhouse.io/anthropic/jobs/5254803008 | anthropic | London variant of role 5110511008 |
+| 2026-06-16 | Staff+ Software Engineer, Inference Runtime | Anthropic | Remote / SF / Seattle / NYC | https://job-boards.greenhouse.io/anthropic/jobs/5257650008 | anthropic | — |
+| 2026-06-16 | Senior FullStack Software Engineer | DiliTrust | Remote | https://jobs.lever.co/dilitrust/994eaa97-98b4-463b-9cee-4d41730d9a2c | lever_remote | Node.js / Vue.js; new posting |
+| 2026-06-16 | ML Engineer | Eagle | New York, NY (Onsite) | https://news.ycombinator.com/item?id=48357725#48477019 | hn_hiring | $150K–$300K; AI for civil/MEP engineering firms |
+| 2026-06-16 | Staff Software Engineer | Eagle | New York, NY (Onsite) | https://news.ycombinator.com/item?id=48357725#48477019 | hn_hiring | $150K–$300K; AI for civil/MEP engineering firms |
+| 2026-06-16 | Senior Software Engineer | EngagedMD | Remote (US) | https://weworkremotely.com/remote-jobs/engagedmd-senior-software-engineer | weworkremotely_eng | healthcare tech |
+| 2026-06-16 | Senior Backend Engineer | EveryoneSocial | Remote | https://weworkremotely.com/remote-jobs/everyonesocial-senior-backend-engineer-profitable-startup-veteran-team-market-leader | weworkremotely_eng | social selling platform |
+| 2026-06-16 | Backend Engineer | Harmony AI | Chattanooga, TN / deployed | https://news.ycombinator.com/item?id=48357725#48533484 | hn_hiring | manufacturing AI OS; Python/TS; deployed to factory sites |
+| 2026-06-16 | Full-Stack Engineer | Harmony AI | Chattanooga, TN / deployed | https://news.ycombinator.com/item?id=48357725#48533484 | hn_hiring | manufacturing AI OS; Python/TS/React; deployed to factory sites |
+| 2026-06-16 | Remote Senior Software Engineer | Jobgether | Remote | https://jobs.lever.co/jobgether/6e3434ee-1cb6-4b7f-a9d9-fe966d447108 | lever_remote | aggregator |
+| 2026-06-16 | Senior Software Engineer (Remote) | Jobgether | Remote | https://jobs.lever.co/jobgether/5a4f2cea-dde2-4c92-84c9-5e760db59959 | lever_remote | aggregator |
+| 2026-06-16 | Senior AI Engineer / Data Annotator | Lemon.io | Remote | https://weworkremotely.com/remote-jobs/lemon-io-senior-ai-engineer-data-annotator | weworkremotely_eng | talent marketplace |
+| 2026-06-16 | Senior Backend Engineer | Merchstack | Remote | https://weworkremotely.com/remote-jobs/merchstack-senior-backend-engineer | weworkremotely_eng | — |
+| 2026-06-16 | Senior Backend Engineer | Momentum.io | Remote | https://weworkremotely.com/remote-jobs/momentum-io-senior-backend-engineer | weworkremotely_eng | — |
+| 2026-06-16 | Senior Software Engineer, Full-Stack | Ollie | Remote (US) | https://jobs.lever.co/myollie/525098a6-971a-41f0-8e94-ab06bec0b432 | lever_remote | pet health; monthly in-person NYC area |
+| 2026-06-16 | Senior or Staff Software Engineer | OneSignal | Remote (US) | https://job-boards.greenhouse.io/onesignal/jobs/4426356006 | greenhouse_remote | push notifications / messaging |
+| 2026-06-16 | Senior Software Engineer | Oportun | Remote | https://job-boards.greenhouse.io/oportun/jobs/4695631005 | greenhouse_remote | fintech / lending |
+| 2026-06-16 | Senior Data Engineer | Peanut App | Remote | https://weworkremotely.com/remote-jobs/peanut-app-senior-data-engineer | weworkremotely_eng | social app for parents |
+| 2026-06-16 | Senior Software Engineer, .NET | PerfectServe | Remote (US) | https://job-boards.greenhouse.io/perfectserve/jobs/5826519004 | greenhouse_remote | distinct from prior PerfectServe listing |
+| 2026-06-16 | Senior Software Engineer | Process Street | Remote | https://job-boards.greenhouse.io/processstreet/jobs/8519430002 | greenhouse_remote | AI-native SaaS workflow platform |
+| 2026-06-16 | Senior Software Engineer | Strange Loop Labs | Remote (AU/CA/MX/NZ/US) | https://weworkremotely.com/remote-jobs/strange-loop-labs-senior-software-engineer | weworkremotely_eng | $100K+; distributed systems |
+| 2026-06-16 | Backend / API Engineer, Billing | Stripe | Toronto, Canada | https://stripe.com/jobs/listing/backend-api-engineer-billing/7737237 | stripe | — |
+| 2026-06-16 | Senior Software Engineer | Toptal | Remote (Worldwide) | https://weworkremotely.com/remote-jobs/toptal-senior-software-engineer | weworkremotely_eng | talent marketplace |
+| 2026-06-16 | Senior Software Engineer (Product Platform) | Veriff | Remote | https://weworkremotely.com/remote-jobs/veriff-senior-software-engineer-product-platform | weworkremotely_eng | identity verification |
+| 2026-06-16 | Senior Backend Engineer | Zencastr | Remote | https://weworkremotely.com/remote-jobs/zencastr-senior-backend-engineer-full-remote | weworkremotely_eng | distinct from prior Zencastr ML listing |
+| 2026-06-16 | Senior/Staff Software Engineer, Operational Tools | Zoox | Remote | https://jobs.lever.co/zoox/b6799ed0-252b-4535-a908-af77eb130415 | lever_remote | autonomous vehicles |
