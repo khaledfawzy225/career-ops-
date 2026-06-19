@@ -386,3 +386,35 @@ Managed by `scan` mode. Do not edit rows manually — use `apply`/`track` modes 
 | 2026-06-16 | Senior Software Engineer (Product Platform) | Veriff | Remote | https://weworkremotely.com/remote-jobs/veriff-senior-software-engineer-product-platform | weworkremotely_eng | identity verification |
 | 2026-06-16 | Senior Backend Engineer | Zencastr | Remote | https://weworkremotely.com/remote-jobs/zencastr-senior-backend-engineer-full-remote | weworkremotely_eng | distinct from prior Zencastr ML listing |
 | 2026-06-16 | Senior/Staff Software Engineer, Operational Tools | Zoox | Remote | https://jobs.lever.co/zoox/b6799ed0-252b-4535-a908-af77eb130415 | lever_remote | autonomous vehicles |
+| 2026-06-19 | Senior Independent AI Engineer / Architect | A.Team | Remote | https://weworkremotely.com/remote-jobs/a-team-senior-independent-ai-engineer-architect | weworkremotely_eng | $120–170/hr; invite-only network |
+| 2026-06-19 | Senior Full Stack Engineer | Aguru UK Ltd | Remote | https://weworkremotely.com/remote-jobs/aguru-uk-ltd-senior-full-stack-engineer | weworkremotely_eng | — |
+| 2026-06-19 | Senior Software Engineer (Experience) | Chainguard | Remote | https://job-boards.greenhouse.io/chainguard/jobs/4670626006 | greenhouse_remote | supply chain security |
+| 2026-06-19 | Senior Software Engineer-6 | Coinbase | Remote (US) | https://boards.greenhouse.io/coinbase/jobs/7163969 | greenhouse_remote | crypto |
+| 2026-06-19 | Senior Staff Software Engineer, Onboarding | Coinbase | Remote (US) | https://job-boards.greenhouse.io/coinbase/jobs/7366552 | greenhouse_remote | crypto; Identity team |
+| 2026-06-19 | Staff Fullstack Product Software Engineer, Dash | Dropbox | Remote | https://weworkremotely.com/remote-jobs/dropbox-staff-fullstack-product-software-engineer-dash | weworkremotely_eng | — |
+| 2026-06-19 | Senior Staff Software Engineer | EarnIn | Remote | https://job-boards.greenhouse.io/earnin/jobs/7440771 | greenhouse_remote | $251K–$306K + equity |
+| 2026-06-19 | Software Engineer - Backend | Empower | Remote (US) | https://builtin.com/job/backend-software-engineer-remote/3254943 | builtin_remote | — |
+| 2026-06-19 | Staff Software Engineer - Backend | Empower.me | Remote | https://builtin.com/job/staff-software-engineer-backend-remote/3857779 | builtin_remote | — |
+| 2026-06-19 | Staff Software Engineer | EngagedMD | Remote (US) | https://weworkremotely.com/remote-jobs/engagedmd-staff-software-engineer | weworkremotely_eng | healthcare tech |
+| 2026-06-19 | Senior Software Engineer, Menus Core Services | ezCater | Remote | https://job-boards.greenhouse.io/ezcaterinc/jobs/5010637007 | greenhouse_remote | $141K–$174K |
+| 2026-06-19 | Software Engineer, Backend | Fictiv | Remote (US) | https://boards.greenhouse.io/fictiv/jobs/6300377002 | greenhouse_remote | on-demand manufacturing |
+| 2026-06-19 | Backend Software Engineer | Fieldwire by Hilti | Remote (US) / SF | https://job-boards.greenhouse.io/fieldwire/jobs/8517598002 | greenhouse_remote | construction tech |
+| 2026-06-19 | Senior Software Engineer | GiveDirectly | Remote | https://job-boards.greenhouse.io/givedirectly/jobs/4558344005 | greenhouse_remote | non-profit; East Africa TZ overlap |
+| 2026-06-19 | Staff Backend Engineer, Databases Tempo | Grafana Labs | Remote (US/CA) | https://job-boards.greenhouse.io/grafanalabs/jobs/5982444004 | greenhouse_remote | — |
+| 2026-06-19 | Software Engineer, Customer Studio Backend | Hightouch | Remote | https://job-boards.greenhouse.io/hightouch/jobs/5983811004 | greenhouse_remote | $180K–$400K; reverse ETL |
+| 2026-06-19 | Senior Software Engineer | Kasa | Remote (US) | https://job-boards.greenhouse.io/kasaliving/jobs/7601863003 | greenhouse_remote | $140K–$160K; hospitality tech |
+| 2026-06-19 | Staff Software Engineer - AI Website Builder | Luxury Presence | Remote (US) | https://jobs.lever.co/luxurypresence/b6cc6269-1a3c-4093-99fe-3841fdf3b533 | lever_remote | 5+ yrs; AI-first platform |
+| 2026-06-19 | Staff Software Engineer, Backend | Machinify | Remote | https://builtin.com/job/staff-software-engineer-backend-remote/4456760 | builtin_remote | healthcare AI |
+| 2026-06-19 | Senior Software Engineer, Back End | Newsela | Remote | https://job-boards.greenhouse.io/newsela/jobs/7783162 | greenhouse_remote | EdTech |
+| 2026-06-19 | Backend Software Engineer – Okta PAM | Okta | Remote | https://boards.greenhouse.io/okta/jobs/7826456 | greenhouse_remote | identity/security platform |
+| 2026-06-19 | Senior Software Engineer, Full Stack (Node.js & React, AI) | Oowlish Technology | Remote | https://jobs.lever.co/oowlish/240424ff-5a04-44df-b9bf-5530bccf7727 | lever_remote | distinct from prior Oowlish listing |
+| 2026-06-19 | Software Engineer | Remesh | Remote | https://job-boards.greenhouse.io/remesh/jobs/8450776002 | greenhouse_remote | AI-powered research platform |
+| 2026-06-19 | Senior Backend Software Engineer | runZero | Remote | https://builtin.com/job/senior-backend-software-engineer-remote/2486501 | builtin_remote | Golang; network security |
+| 2026-06-19 | Senior/Staff/Principal Software Engineer (CMS) | Skylight | Remote | https://job-boards.greenhouse.io/skylighthq/jobs/4688194005 | greenhouse_remote | govt tech |
+| 2026-06-19 | Senior Software Engineer, ML Platform | Speechify | Remote | https://weworkremotely.com/remote-jobs/speechify-inc-senior-software-engineer-ml-platform-data-acquisition-python | weworkremotely_eng | text-to-speech AI |
+| 2026-06-19 | Senior Software Engineer, Platform | Speechify | Remote | https://weworkremotely.com/remote-jobs/speechify-inc-senior-software-engineer-platform-1 | weworkremotely_eng | text-to-speech AI |
+| 2026-06-19 | Senior Software Engineer, Web | Speechify | Remote | https://weworkremotely.com/remote-jobs/speechify-inc-senior-software-engineer-web-1 | weworkremotely_eng | text-to-speech AI |
+| 2026-06-19 | AI Engineer / Python Developer | Toptal | Remote | https://weworkremotely.com/remote-jobs/toptal-ai-engineer-python-develope | weworkremotely_eng | contract; deadline Jun 21 |
+| 2026-06-19 | Backend Engineer (Mid-Senior) | Urban Legend | Remote | https://weworkremotely.com/remote-jobs/urban-legend-backend-engineer-mid-senior | weworkremotely_eng | — |
+| 2026-06-19 | Principal Software Engineer (Backend) | Veradigm | Remote | https://builtin.com/job/principal-software-engineer-backend-remote/6489280 | builtin_remote | health IT |
+| 2026-06-19 | Senior Software Engineer, Registry | Weights & Biases | Remote (US) | https://jobs.lever.co/wandb/91c343ca-df62-40e5-a54b-479743e5d27c | lever_remote | MLOps |
