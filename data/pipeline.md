@@ -435,3 +435,109 @@ Managed by `scan` mode. Do not edit rows manually — use `apply`/`track` modes 
 | 2026-06-22 | Senior Software Engineer, Support AI | Toast | Remote (US) | https://job-boards.greenhouse.io/toast/jobs/7894578 | greenhouse_remote | — |
 | 2026-06-22 | Staff Software Engineer | Twilio | Remote | https://job-boards.greenhouse.io/twilio/jobs/7944328 | greenhouse_remote | compliance/KYC; applications close Jun 30 |
 | 2026-06-22 | Software Engineer, eve | Vercel | NYC / SF | https://vercel.com/careers/software-engineer-eve-6098390004 | vercel | — |
+| 2026-12-16 | Engineering Manager, Billing Platform | Anthropic | SF / NYC / Seattle | https://job-boards.greenhouse.io/anthropic/jobs/5469291008 | anthropic | — |
+| 2026-12-16 | Engineering Manager, Claude Platform | Anthropic | SF / NYC | https://job-boards.greenhouse.io/anthropic/jobs/5378643008 | anthropic | — |
+| 2026-12-16 | Engineering Manager, Commerce Platform | Anthropic | NYC / SF / Seattle | https://job-boards.greenhouse.io/anthropic/jobs/5504497008 | anthropic | — |
+| 2026-12-16 | Engineering Manager, Connectivity | Anthropic | London, UK | https://job-boards.greenhouse.io/anthropic/jobs/5309805008 | anthropic | — |
+| 2026-12-16 | Engineering Manager, Cybersecurity Products | Anthropic | SF / NYC | https://job-boards.greenhouse.io/anthropic/jobs/5494120008 | anthropic | — |
+| 2026-12-16 | Engineering Manager, Finance Engineering | Anthropic | SF / Seattle | https://job-boards.greenhouse.io/anthropic/jobs/5457708008 | anthropic | — |
+| 2026-12-16 | Engineering Manager, Growth | Anthropic | SF / NYC / Seattle | https://job-boards.greenhouse.io/anthropic/jobs/5361472008 | anthropic | — |
+| 2026-12-16 | Engineering Manager, Labs | Anthropic | Remote-Friendly / SF / Seattle / NYC | https://job-boards.greenhouse.io/anthropic/jobs/5369102008 | anthropic | — |
+| 2026-12-16 | Engineering Manager, Research Data Platform | Anthropic | SF / NYC | https://job-boards.greenhouse.io/anthropic/jobs/5297059008 | anthropic | — |
+| 2026-12-16 | Engineering Manager, Search | Anthropic | SF / NYC | https://job-boards.greenhouse.io/anthropic/jobs/5371065008 | anthropic | — |
+| 2026-12-16 | Recruiting Analytics Data Engineer | Anthropic | SF / NYC / Seattle | https://job-boards.greenhouse.io/anthropic/jobs/5424111008 | anthropic | — |
+| 2026-12-16 | Senior + Software Engineer, Search | Anthropic | SF / NYC | https://job-boards.greenhouse.io/anthropic/jobs/5422684008 | anthropic | — |
+| 2026-12-16 | Software Engineer, Beneficial Deployments | Anthropic | SF / NYC | https://job-boards.greenhouse.io/anthropic/jobs/4942024008 | anthropic | — |
+| 2026-12-16 | Software Engineer, Business Technology | Anthropic | NYC / Seattle / SF | https://job-boards.greenhouse.io/anthropic/jobs/5400153008 | anthropic | — |
+| 2026-12-16 | Software Engineer, Business Technology | Anthropic | London, UK | https://job-boards.greenhouse.io/anthropic/jobs/5400160008 | anthropic | — |
+| 2026-12-16 | Software Engineer, Labs | Anthropic | SF / NYC / Seattle | https://job-boards.greenhouse.io/anthropic/jobs/5017202008 | anthropic | — |
+| 2026-12-16 | Software Engineer, Model-to-Product Behavior Engineering | Anthropic | San Francisco, CA | https://job-boards.greenhouse.io/anthropic/jobs/5487188008 | anthropic | — |
+| 2026-12-16 | Software Engineer, Research Productivity | Anthropic | SF / NYC | https://job-boards.greenhouse.io/anthropic/jobs/5283063008 | anthropic | — |
+| 2026-12-16 | Software Engineer, Tokens and Prompt Structures | Anthropic | SF / NYC | https://job-boards.greenhouse.io/anthropic/jobs/5421263008 | anthropic | — |
+| 2026-12-16 | Staff / Senior Software Engineer, Security Fusion Platform | Anthropic | SF / NYC / Seattle | https://job-boards.greenhouse.io/anthropic/jobs/5434559008 | anthropic | — |
+| 2026-12-16 | Staff Software Engineer, Claude Code | Anthropic | SF / NYC / Seattle | https://job-boards.greenhouse.io/anthropic/jobs/5383610008 | anthropic | — |
+| 2026-12-16 | Staff Software Engineer, Code RL | Anthropic | SF / NYC / Seattle | https://job-boards.greenhouse.io/anthropic/jobs/5370690008 | anthropic | — |
+| 2026-12-16 | Staff Software Engineer, Environments Infrastructure | Anthropic | SF / NYC | https://job-boards.greenhouse.io/anthropic/jobs/5367436008 | anthropic | — |
+| 2026-12-16 | Staff Software Engineer, Finance Engineering | Anthropic | NYC / SF / Seattle | https://job-boards.greenhouse.io/anthropic/jobs/5457716008 | anthropic | — |
+| 2026-12-16 | Staff Software Engineer, Growth | Anthropic | SF / NYC / Seattle | https://job-boards.greenhouse.io/anthropic/jobs/5363469008 | anthropic | — |
+| 2026-12-16 | Staff Software Engineer, GTM AI Engineering | Anthropic | Remote-Friendly / SF / Seattle | https://job-boards.greenhouse.io/anthropic/jobs/5390966008 | anthropic | — |
+| 2026-12-16 | Staff Software Engineer, Internal Products | Anthropic | Remote-Friendly / SF / Seattle / NYC | https://job-boards.greenhouse.io/anthropic/jobs/5481096008 | anthropic | — |
+| 2026-12-16 | Staff Software Engineer, Support Technology | Anthropic | SF / NYC / Seattle | https://job-boards.greenhouse.io/anthropic/jobs/5478876008 | anthropic | — |
+| 2026-12-16 | Staff+ Software Engineer, Access Programs | Anthropic | SF / NYC / Seattle | https://job-boards.greenhouse.io/anthropic/jobs/5433814008 | anthropic | — |
+| 2026-12-16 | Staff+ Software Engineer, Account Abuse | Anthropic | SF / NYC / Seattle | https://job-boards.greenhouse.io/anthropic/jobs/5123039008 | anthropic | — |
+| 2026-12-16 | Staff+ Software Engineer, Account Abuse (Machine Learning) | Anthropic | SF / NYC | https://job-boards.greenhouse.io/anthropic/jobs/5436293008 | anthropic | — |
+| 2026-12-16 | Staff+ Software Engineer, Account Creation | Anthropic | SF / NYC / Seattle | https://job-boards.greenhouse.io/anthropic/jobs/5433813008 | anthropic | — |
+| 2026-12-16 | Staff+ Software Engineer, Auth & Identity | Anthropic | SF / NYC | https://job-boards.greenhouse.io/anthropic/jobs/5398227008 | anthropic | — |
+| 2026-12-16 | Staff+ Software Engineer, Claude Design | Anthropic | SF / NYC | https://job-boards.greenhouse.io/anthropic/jobs/5477746008 | anthropic | — |
+| 2026-12-16 | Staff+ Software Engineer, Claude for Platforms | Anthropic | San Francisco, CA | https://job-boards.greenhouse.io/anthropic/jobs/5392335008 | anthropic | — |
+| 2026-12-16 | Staff+ Software Engineer, Claude Managed Agents | Anthropic | SF / NYC | https://job-boards.greenhouse.io/anthropic/jobs/5395767008 | anthropic | — |
+| 2026-12-16 | Staff+ Software Engineer, Claude Science | Anthropic | SF / NYC | https://job-boards.greenhouse.io/anthropic/jobs/5412734008 | anthropic | — |
+| 2026-12-16 | Staff+ Software Engineer, Consumer | Anthropic | NYC / SF / Seattle | https://job-boards.greenhouse.io/anthropic/jobs/5477652008 | anthropic | — |
+| 2026-12-16 | Staff+ Software Engineer, Distributed Systems | Anthropic | NYC / SF | https://job-boards.greenhouse.io/anthropic/jobs/5424404008 | anthropic | — |
+| 2026-12-16 | Staff+ Software Engineer, Enterprise (Full Stack) | Anthropic | SF / NYC | https://job-boards.greenhouse.io/anthropic/jobs/5454882008 | anthropic | — |
+| 2026-12-16 | Staff+ Software Engineer, Enterprise (Platform) | Anthropic | SF / NYC | https://job-boards.greenhouse.io/anthropic/jobs/5288742008 | anthropic | — |
+| 2026-12-16 | Staff+ Software Engineer, Enterprise AI Products | Anthropic | SF / NYC | https://job-boards.greenhouse.io/anthropic/jobs/5368034008 | anthropic | — |
+| 2026-12-16 | Staff+ Software Engineer, Enterprise Connectivity | Anthropic | SF / NYC | https://job-boards.greenhouse.io/anthropic/jobs/5173120008 | anthropic | — |
+| 2026-12-16 | Staff+ Software Engineer, Enterprise Knowledge Work | Anthropic | SF / NYC | https://job-boards.greenhouse.io/anthropic/jobs/5289450008 | anthropic | — |
+| 2026-12-16 | Staff+ Software Engineer, ML Inference Path | Anthropic | San Francisco, CA | https://job-boards.greenhouse.io/anthropic/jobs/5419869008 | anthropic | — |
+| 2026-12-16 | Staff+ Software Engineer, ML Sampling Path | Anthropic | San Francisco, CA | https://job-boards.greenhouse.io/anthropic/jobs/5419868008 | anthropic | — |
+| 2026-12-16 | Staff+ Software Engineer, Payment Fraud | Anthropic | SF / NYC / Seattle | https://job-boards.greenhouse.io/anthropic/jobs/5325909008 | anthropic | — |
+| 2026-12-16 | Staff+ Software Engineer, Platform Acceleration | Anthropic | SF / NYC / Seattle | https://job-boards.greenhouse.io/anthropic/jobs/5451889008 | anthropic | — |
+| 2026-12-16 | Staff+ Software Engineer, Platform Connectivity | Anthropic | London / SF | https://job-boards.greenhouse.io/anthropic/jobs/5394948008 | anthropic | — |
+| 2026-12-16 | Staff+ Software Engineer, Platform Distribution | Anthropic | SF / NYC | https://job-boards.greenhouse.io/anthropic/jobs/5397005008 | anthropic | — |
+| 2026-12-16 | Staff+ Software Engineer, Platform Intelligence | Anthropic | SF / NYC | https://job-boards.greenhouse.io/anthropic/jobs/5472201008 | anthropic | — |
+| 2026-12-16 | Staff+ Software Engineer, Platform Portability | Anthropic | SF / NYC / Seattle | https://job-boards.greenhouse.io/anthropic/jobs/5397131008 | anthropic | — |
+| 2026-12-16 | Staff+ Software Engineer, Platform Safety | Anthropic | NYC / SF / Seattle | https://job-boards.greenhouse.io/anthropic/jobs/5458794008 | anthropic | — |
+| 2026-12-16 | Staff+ Software Engineer, Product Sandboxing | Anthropic | SF / NYC / Seattle | https://job-boards.greenhouse.io/anthropic/jobs/5394943008 | anthropic | — |
+| 2026-12-16 | Staff+ Software Engineer, Safeguards Data | Anthropic | New York City, NY | https://job-boards.greenhouse.io/anthropic/jobs/5379140008 | anthropic | — |
+| 2026-12-16 | Staff+ Software Engineer, Safeguards Evals | Anthropic | NYC / SF / Seattle | https://job-boards.greenhouse.io/anthropic/jobs/5477379008 | anthropic | — |
+| 2026-12-16 | Staff+ Software Engineer, Safeguards Human Review Tooling | Anthropic | NYC / SF | https://job-boards.greenhouse.io/anthropic/jobs/5342935008 | anthropic | — |
+| 2026-12-16 | Staff+ Software Engineer, Safeguards Infrastructure | Anthropic | London, UK | https://job-boards.greenhouse.io/anthropic/jobs/5074908008 | anthropic | — |
+| 2026-12-16 | Staff+ Software Engineer, Safeguards Model Releases | Anthropic | NYC / SF / Seattle | https://job-boards.greenhouse.io/anthropic/jobs/5505736008 | anthropic | — |
+| 2026-12-16 | Staff+ Software Engineer, STEM | Anthropic | SF / NYC / Seattle | https://job-boards.greenhouse.io/anthropic/jobs/5468901008 | anthropic | — |
+| 2026-12-16 | Applied AI Engineer, Codex Core Agent | OpenAI | San Francisco, CA | https://openai.com/careers/applied-ai-engineer-codex-core-agent-san-francisco/ | openai | — |
+| 2026-12-16 | Applied AI Engineer, Enterprise | OpenAI | San Francisco, CA | https://openai.com/careers/applied-ai-engineer-enterprise-san-francisco/ | openai | — |
+| 2026-12-16 | Applied AI Engineer, Startups | OpenAI | San Francisco, CA | https://openai.com/careers/applied-ai-engineer-startups-san-francisco/ | openai | — |
+| 2026-12-16 | Backend Engineer, Consumer Devices | OpenAI | San Francisco, CA | https://openai.com/careers/backend-engineer-consumer-devices-san-francisco/ | openai | — |
+| 2026-12-16 | Backend Software Engineer, Applied Foundations | OpenAI | San Francisco, CA | https://openai.com/careers/backend-software-engineer-applied-foundations-san-francisco/ | openai | — |
+| 2026-12-16 | Backend Software Engineer, Codex for Finance | OpenAI | San Francisco, CA | https://openai.com/careers/backend-software-engineer-codex-for-finance-san-francisco/ | openai | — |
+| 2026-12-16 | Backend Software Engineer, Gov | OpenAI | Washington, DC | https://openai.com/careers/backend-software-engineer-gov-washington-dc/ | openai | — |
+| 2026-12-16 | Data Engineer | OpenAI | San Francisco, CA | https://openai.com/careers/data-engineer-san-francisco/ | openai | — |
+| 2026-12-16 | Data Engineer, Capacity Analysis & Tooling | OpenAI | San Francisco, CA | https://openai.com/careers/data-engineer-capacity-analysis-and-tooling-san-francisco/ | openai | — |
+| 2026-12-16 | Data Engineer, Core Experimentation | OpenAI | Seattle, WA | https://openai.com/careers/data-engineer-core-experimentation-seattle/ | openai | — |
+| 2026-12-16 | Data Engineer, Hardware & Consumer Devices | OpenAI | San Francisco, CA | https://openai.com/careers/data-engineer-hardware-and-consumer-devices-san-francisco/ | openai | — |
+| 2026-12-16 | Data Engineer, People Innovation Labs | OpenAI | San Francisco, CA | https://openai.com/careers/data-engineer-people-innovation-labs-san-francisco/ | openai | — |
+| 2026-12-16 | Engineering Manager, AI for Law | OpenAI | San Francisco, CA | https://openai.com/careers/engineering-manager-ai-for-law-san-francisco/ | openai | — |
+| 2026-12-16 | Engineering Manager, ChatGPT Space | OpenAI | San Francisco, CA | https://openai.com/careers/engineering-manager-chatgpt-space-san-francisco/ | openai | — |
+| 2026-12-16 | Engineering Manager, Client Platform Engineering | OpenAI | San Francisco, CA | https://openai.com/careers/engineering-manager-client-platform-engineering-san-francisco/ | openai | — |
+| 2026-12-16 | Engineering Manager, Cooperative Systems | OpenAI | San Francisco, CA | https://openai.com/careers/engineering-manager-cooperative-systems-san-francisco/ | openai | — |
+| 2026-12-16 | Engineering Manager, Cooperative Systems | OpenAI | Seattle, WA | https://openai.com/careers/engineering-manager-cooperative-systems-seattle/ | openai | — |
+| 2026-12-16 | Engineering Manager, Core Experimentation | OpenAI | Seattle, WA | https://openai.com/careers/engineering-manager-core-experimentation-seattle/ | openai | — |
+| 2026-12-16 | Engineering Manager, Core Services | OpenAI | San Francisco, CA | https://openai.com/careers/engineering-manager-core-services-san-francisco/ | openai | — |
+| 2026-12-16 | Engineering Manager, Distillation & Detection Platform | OpenAI | San Francisco, CA | https://openai.com/careers/engineering-manager-distillation-and-detection-platform-san-francisco/ | openai | — |
+| 2026-12-16 | Engineering Manager, Guardian | OpenAI | London, UK | https://openai.com/careers/engineering-manager-guardian-london-uk/ | openai | — |
+| 2026-12-16 | Engineering Manager, Infrastructure - Core Experimentation | OpenAI | Seattle, WA | https://openai.com/careers/engineering-manager-infrastructure-core-experimentation-seattle/ | openai | — |
+| 2026-12-16 | Engineering Manager, MLE | OpenAI | San Francisco, CA | https://openai.com/careers/engineering-manager-mle-san-francisco/ | openai | — |
+| 2026-12-16 | Engineering Manager, Model Experimentation Platform | OpenAI | San Francisco, CA | https://openai.com/careers/engineering-manager-model-experimentation-platform-san-francisco/ | openai | — |
+| 2026-12-16 | Engineering Manager, People Innovation Labs | OpenAI | New York City, NY | https://openai.com/careers/engineering-manager-people-innovation-labs-new-york-city/ | openai | — |
+| 2026-12-16 | Forward Deployed Software Engineer - NYC | OpenAI | New York City, NY | https://openai.com/careers/forward-deployed-software-engineer-nyc-new-york-city/ | openai | — |
+| 2026-12-16 | Forward Deployed Software Engineer - SF | OpenAI | San Francisco, CA | https://openai.com/careers/forward-deployed-software-engineer-sf-san-francisco/ | openai | — |
+| 2026-12-16 | Founding Full Stack Software Engineer, Consulting | OpenAI | San Francisco, CA | https://openai.com/careers/founding-full-stack-software-engineer-consulting-san-francisco/ | openai | — |
+| 2026-12-16 | Founding Full Stack Software Engineer, Legal | OpenAI | San Francisco, CA | https://openai.com/careers/founding-full-stack-software-engineer-legal-san-francisco/ | openai | — |
+| 2026-12-16 | AI Engineer | Stripe | Toronto / Atlanta / Chicago / NYC / Seattle / SF | https://stripe.com/careers/listing/ai-engineer/8144196 | stripe | — |
+| 2026-12-16 | Engineering Manager, Dashboard | Vercel | San Francisco, CA | https://vercel.com/careers/engineering-manager-dashboard-6115908004 | vercel | — |
+| 2026-12-16 | Security Software Engineer, Detection & Response | Vercel | United States (Remote) | https://vercel.com/careers/security-software-engineer-detection-and-response-us-6273062004 | vercel | — |
+| 2026-12-16 | Security Software Engineer, IAM | Vercel | NYC / SF | https://vercel.com/careers/security-software-engineer-iam-6093255004 | vercel | — |
+| 2026-12-16 | Software Engineer, Agent Auth | Vercel | San Francisco, CA | https://vercel.com/careers/software-engineer-agent-auth-6242246004 | vercel | — |
+| 2026-12-16 | Software Engineer, Agentic Infrastructure | Vercel | NYC / SF | https://vercel.com/careers/software-engineer-agentic-infrastructure-6199608004 | vercel | — |
+| 2026-12-16 | Software Engineer, Backend | Vercel | NYC / SF | https://vercel.com/careers/software-engineer-backend-6195153004 | vercel | — |
+| 2026-12-16 | Software Engineer, CDN Content | Vercel | San Francisco, CA | https://vercel.com/careers/software-engineer-cdn-content-6105394004 | vercel | — |
+| 2026-12-16 | Software Engineer, Compute | Vercel | San Francisco, CA | https://vercel.com/careers/software-engineer-compute-6240736004 | vercel | — |
+| 2026-12-16 | Software Engineer, Connect | Vercel | San Francisco, CA | https://vercel.com/careers/software-engineer-connect-6242244004 | vercel | — |
+| 2026-12-16 | Software Engineer, Next.js | Vercel | NYC / SF | https://vercel.com/careers/software-engineer-next-js-6137958004 | vercel | — |
+| 2026-12-16 | Software Engineer, Platform | Vercel | NYC / SF | https://vercel.com/careers/software-engineer-platform-6195280004 | vercel | — |
+| 2026-12-16 | Software Engineer, Runtimes | Vercel | San Francisco, CA | https://vercel.com/careers/software-engineer-runtimes-6150691004 | vercel | — |
+| 2026-12-16 | Software Engineer, Tasks | Vercel | San Francisco, CA | https://vercel.com/careers/software-engineer-tasks-6207796004 | vercel | — |
+| 2026-12-16 | Software Engineer, Trust & Safety | Vercel | NYC / SF | https://vercel.com/careers/software-engineer-trust-and-safety-5649459004 | vercel | — |
+| 2026-12-16 | Software Engineer, Vercel Agent | Vercel | New York City, NY | https://vercel.com/careers/software-engineer-vercel-agent-6264524004 | vercel | — |
+| 2026-12-16 | Software Engineer, Website | Vercel | New York City, NY | https://vercel.com/careers/software-engineer-website-5732855004 | vercel | — |
