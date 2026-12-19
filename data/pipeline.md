@@ -541,3 +541,12 @@ Managed by `scan` mode. Do not edit rows manually — use `apply`/`track` modes 
 | 2026-12-16 | Software Engineer, Trust & Safety | Vercel | NYC / SF | https://vercel.com/careers/software-engineer-trust-and-safety-5649459004 | vercel | — |
 | 2026-12-16 | Software Engineer, Vercel Agent | Vercel | New York City, NY | https://vercel.com/careers/software-engineer-vercel-agent-6264524004 | vercel | — |
 | 2026-12-16 | Software Engineer, Website | Vercel | New York City, NY | https://vercel.com/careers/software-engineer-website-5732855004 | vercel | — |
+| 2026-12-19 | Engineering Manager | Vercel | New York City / San Francisco | https://vercel.com/careers/engineering-manager-6115908004 | vercel | — |
+| 2026-12-19 | Software Engineer, Full-Stack | Vercel | New York City / San Francisco | https://vercel.com/careers/software-engineer-full-stack-6288853004 | vercel | — |
+| 2026-12-19 | Software Engineer, Trust & Safety | Vercel | United States | https://vercel.com/careers/software-engineer-trust-and-safety-us-5788954004 | vercel | — |
+| 2026-12-19 | Staff Software Engineer - Platform, SysEng | Jobgether (Lever) | Remote (per search) | https://jobs.lever.co/jobgether/2ca84aa3-ece2-4056-84bc-97e4cc9c8e72/apply | lever_remote | — |
+| 2026-12-19 | Senior Software Engineer, Developer Platform | Offchain Labs | Remote (per search) | https://jobs.lever.co/offchainlabs/ea44f500-981b-4d7e-9203-3ada1dc12365/apply | lever_remote | — |
+| 2026-12-19 | Staff Software Engineer | Jobgether (Lever) | Remote (per search) | https://jobs.lever.co/jobgether/62f0b774-2e93-41bf-8ee2-b3205a8a5a66/apply | lever_remote | — |
+| 2026-12-19 | Staff Software Engineer, Infrastructure | Jobgether (Lever) | Unknown | https://jobs.lever.co/jobgether/9b071264-e570-4c35-a818-842c18561a4e/apply | lever_remote | — |
+| 2026-12-19 | Lead Software Engineer | Jobgether (Lever) | Remote (per search) | https://jobs.lever.co/jobgether/ccb32a28-65b2-4a59-b2b6-3498cd932a8a/apply | lever_remote | — |
+| 2026-12-19 | Principal Platform Engineer | Jobgether (Lever) | Remote (per search) | https://jobs.lever.co/jobgether/f00d9152-5c7a-4f2e-963b-3eea3b2762bb/apply | lever_remote | — |
