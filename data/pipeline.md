@@ -550,3 +550,5 @@ Managed by `scan` mode. Do not edit rows manually — use `apply`/`track` modes 
 | 2026-12-19 | Staff Software Engineer, Infrastructure | Jobgether (Lever) | Unknown | https://jobs.lever.co/jobgether/9b071264-e570-4c35-a818-842c18561a4e/apply | lever_remote | — |
 | 2026-12-19 | Lead Software Engineer | Jobgether (Lever) | Remote (per search) | https://jobs.lever.co/jobgether/ccb32a28-65b2-4a59-b2b6-3498cd932a8a/apply | lever_remote | — |
 | 2026-12-19 | Principal Platform Engineer | Jobgether (Lever) | Remote (per search) | https://jobs.lever.co/jobgether/f00d9152-5c7a-4f2e-963b-3eea3b2762bb/apply | lever_remote | — |
+| 2026-12-22 | Senior Software Engineer (Backend) | Censys | Remote (US) | https://boards.greenhouse.io/censys/jobs/7104042002 | greenhouse_remote | — |
+| 2026-12-22 | Staff Software Engineer, AI | Spot AI | Remote (US) | https://boards.greenhouse.io/spotai/jobs/5849617003 | greenhouse_remote | — |
